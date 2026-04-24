@@ -1,10 +1,28 @@
-- 👋 Hi, I’m @sedge87
-- 👀 I’m interested in ... microbits and game development
-- 🌱 I’m currently learning ... javascript and eventually C#
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Insight Dashboard
 
-<!---
-sedge87/sedge87 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+A lightweight, browser-based dashboard for exploring uploaded CSV files.
+
+## What it does
+
+- Upload a CSV file and parse it directly in the browser.
+- Auto-generate KPI cards (rows, columns, missing values, numeric summary).
+- Surface key insights such as ranges, top categories, and missing-data rate.
+- Display a data preview table.
+- Build automatic distribution and trend charts.
+
+## Run locally
+
+Because this is a static app, you can open `index.html` directly in a browser.
+
+For a local server:
+
+```bash
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000`.
+
+## Notes
+
+- Best with clean CSVs that include header names in the first row.
+- The CSV parser is intentionally simple (comma-delimited, basic quoted values).
